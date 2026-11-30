@@ -23,7 +23,7 @@
 | [pr](../codex/.codex/skills/pr/SKILL.md) | PR 본문에 요약, before와 after 증거, 머지 위험(one-way 또는 two-way door)을 적는다 | 자동 | diff-review | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/pr)를 한국어로 옮김. 원 출처는 Dex Horthy의 [show-me](https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md), [MIT](../codex/.codex/skills/pr/LICENSE) |
 | [diagnosing-bugs](../codex/.codex/skills/diagnosing-bugs/SKILL.md) | 빨간불이 켜지는 피드백 루프를 먼저 만들고 가설, 계측, 수정, 회귀 테스트로 진행한다 | 자동 | tdd, retro | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs)를 한국어로 옮김, [MIT](../codex/.codex/skills/diagnosing-bugs/LICENSE) |
 | [retro](../codex/.codex/skills/retro/SKILL.md) | 세션을 돌아보고 에이전트 환경(검사, 규약, 지침 파일, 도구)의 개선점을 심각도 순으로 제안한다 | 직접 | diff-review, diagnosing-bugs | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro)를 한국어로 옮기고 `writing-for-agents` 단계를 뺌, [MIT](../codex/.codex/skills/retro/LICENSE) |
-| [worktree](../codex/.codex/skills/worktree/SKILL.md) | 저장소 루트의 `.worktrees/<브랜치>`에 git worktree를 만들고 그 안에서 작업한다 | 자동 | - | 직접 작성, `.worktrees/<브랜치>` 규칙과 생성 스크립트 |
+| [workspace](../codex/.codex/skills/workspace/SKILL.md) | 저장소 루트의 `.worktrees/<브랜치>`에 git worktree를 만들고, 브랜치별 작업 상태를 git config에 기록해 다른 브랜치의 진행 상황을 읽는다 | 자동 | pr, diff-review | 직접 작성, `.worktrees/<브랜치>` 규칙, 생성 스크립트, 상태 기록 스크립트 |
 
 ## 학습
 
