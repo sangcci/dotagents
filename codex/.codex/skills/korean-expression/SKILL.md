@@ -88,4 +88,4 @@ Billit 저장소에서 작업하면 [Billit 문서 저장소](https://github.com
 
 ## 참고
 
-공통 규칙의 원본은 Billit의 [한국어 표현 가이드](https://github.com/JECT-Study/Billit-5th-Docs/blob/main/guide/한국어%20표현%20가이드.md)와 같은 폴더의 가이드다. 메신저, 튜토리얼, How-to, 설명 문서와 화면 설명 규칙은 이 스킬에만 있다. 원 출처는 [snflkd/fluent-korean](https://github.com/snflkd/fluent-korean)이다. 통제 규칙은 ASD-STE100의 구성을, 문장 규칙 일부는 [토스 테크니컬 라이팅 가이드](https://technical-writing.dev/sentence/index.html)를 참고했다.
+공통 규칙의 원본은 Billit의 [한국어 표현 가이드](https://github.com/JECT-Study/Billit-5th-Docs/blob/main/guide/한국어%20표현%20가이드.md)와 같은 폴더의 가이드다. 메신저, 튜토리얼, How-to, 설명 문서와 화면 설명 규칙은 이 스킬에만 있다. 원 출처는 [snflkd/fluent-korean](https://github.com/snflkd/fluent-korean)이다. 통제 규칙은 ASD-STE100의 구성을, 문장 규칙 일부는 [토스 테크니컬 라이팅 가이드](https://technical-writing.dev/sentence/index.html)를 참고했다. K16은 [blader/humanizer](https://github.com/blader/humanizer)의 패턴 중 한국어에 적용할 수 있는 것을 골라 옮겼다.
