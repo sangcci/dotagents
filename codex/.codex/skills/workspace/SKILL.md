@@ -1,6 +1,6 @@
 ---
 name: workspace
-description: 저장소 루트의 .worktrees 아래에 브랜치 이름과 같은 경로로 git worktree를 만들고 그 안에서 작업한다. 브랜치별 작업 상태(designing, implementing 등)를 git config에 기록하고 다른 브랜치의 상태를 읽는다.
+description: 저장소 루트의 .worktrees 아래에 브랜치 이름과 같은 경로로 git worktree를 만들고 그 안에서 작업한다. 브랜치별 작업 상태(designing, implementing 등)를 git config에 기록하고 다른 브랜치의 상태를 읽는다. 파일을 수정하는 작업에 새 브랜치가 필요할 때, 사용자가 브랜치나 worktree를 만들라고 할 때 사용한다.
 ---
 
 # Workspace
@@ -21,7 +21,11 @@ description: 저장소 루트의 .worktrees 아래에 브랜치 이름과 같은
    - 둘 다 없으면 `start-point`(기본값 현재 HEAD)에서 새 브랜치를 만듭니다.
    - 이미 같은 경로에 worktree가 있으면 새로 만들지 않고 그 경로를 출력합니다.
    - `.worktrees/`가 ignore되지 않은 저장소에서는 `.git/info/exclude`에 추가합니다. 추적 중인 `.gitignore`는 수정하지 않습니다.
-3. stdout 마지막 줄이 worktree 절대 경로입니다. 이후 명령, 파일 읽기와 수정은 모두 이 경로를 기준으로 합니다. 셸의 작업 디렉터리가 유지되지 않는 도구라면 명령마다 작업 디렉터리를 지정합니다.
+
+   스크립트는 `cd`, `&&`, 파이프와 묶지 않고 단독으로 실행합니다. Claude Code 샌드박스는 `.git/worktrees`를 읽기 전용으로 두므로, 사용자 설정의 `sandbox.excludedCommands`에 등록한 이 스크립트와 `git worktree *`만 샌드박스 밖에서 실행됩니다. 이 예외는 명령 전체가 패턴과 맞을 때만 적용됩니다. 그래도 샌드박스 때문에 실패하면 `git checkout -b`로 우회하지 말고 샌드박스 밖에서 다시 실행합니다.
+3. stdout 마지막 줄이 worktree 절대 경로입니다. 세션을 이 경로로 옮기고, 이후 명령, 파일 읽기와 수정은 모두 이 경로를 기준으로 합니다.
+   - Claude Code에서는 `EnterWorktree`에 `path`로 이 경로를 넘겨 세션의 작업 디렉터리를 옮깁니다. 이렇게 들어간 worktree는 `ExitWorktree`가 지우지 않으므로, 나올 때는 `action: "keep"`을 씁니다.
+   - 세션의 작업 디렉터리를 옮길 수 없는 도구라면 명령마다 작업 디렉터리를 지정합니다.
 4. 처음 시작하는 상태를 기록합니다. 설계 PR이 있으면 `--design`으로 함께 넘깁니다. 설계를 다른 저장소(docs 등)에서 하는 경우 구현 브랜치는 보통 `implementing`부터 시작합니다.
 5. 사용자에게 worktree 경로와 브랜치 이름을 알립니다.
 
