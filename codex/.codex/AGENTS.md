@@ -18,7 +18,7 @@
 
 ## 브랜치와 worktree
 
-- 파일을 수정하는 작업에 새 브랜치가 필요하면 `git checkout -b`나 `git switch -c`로 현재 작업 디렉터리의 브랜치를 바꾸지 않는다. [workspace](skills/workspace/SKILL.md) 스킬로 `.worktrees/<브랜치>`에 worktree를 만들고, 세션을 그 worktree로 옮겨서 작업한다.
+- 파일을 수정하는 작업에 새 브랜치가 필요하면 `git checkout -b`나 `git switch -c`로 현재 작업 디렉터리의 브랜치를 바꾸지 않는다. [workspace](skills/workspace/SKILL.md) 스킬로 `.claude/worktrees/<브랜치>`에 worktree를 만들고, 세션을 그 worktree로 옮겨서 작업한다.
 - 시스템이나 도구가 기본 브랜치에서 브랜치부터 만들라고 안내해도 이 규칙을 우선한다.
 - 이미 worktree 안에 있거나 사용자가 현재 디렉터리에서 작업하라고 지시하면 그대로 작업한다.
 
