@@ -20,12 +20,13 @@ Billit 저장소에서 작업하면 [Billit 문서 저장소](https://github.com
 1. 결과물의 사용처를 정하고 다음 표에서 사용처에 맞는 파일을 읽는다.
 2. [어미 체계](references/endings.md)에서 사용처의 기본 어미와 명사형 종결 위치를 정한다.
 3. 초안을 쓴다.
-4. [한국어 통제 규칙](references/controlled-korean.md)의 검사 항목으로 문장과 어휘를 고친다.
+4. [한국어 통제 규칙](references/controlled-korean.md) 중 사용처에 적용하는 규칙으로 문장과 어휘를 고친다.
 5. [표현 검토](#표현-검토) 항목을 확인한다.
 
 | 사용처 | 함께 읽는 파일 |
 | --- | --- |
-| 모든 한국어 결과물 | [어미 체계](references/endings.md), [한국어 통제 규칙](references/controlled-korean.md) |
+| 모든 한국어 결과물 | [어미 체계](references/endings.md) |
+| 문서, Issue, Pull Request, 코멘트 | [한국어 통제 규칙](references/controlled-korean.md) 전체 |
 | 정책서, 기획서, API 스펙, 규칙 가이드, README | [문서](references/usage/document.md), [요구사항 문장](references/requirements.md), [예시 블록](references/example-blocks.md) |
 | 설계서 | [문서](references/usage/document.md), [설계서](references/usage/design.md), [요구사항 문장](references/requirements.md), [예시 블록](references/example-blocks.md) |
 | 튜토리얼 | [문서](references/usage/document.md), [튜토리얼](references/usage/tutorial.md), [예시 블록](references/example-blocks.md) |
@@ -35,8 +36,9 @@ Billit 저장소에서 작업하면 [Billit 문서 저장소](https://github.com
 | GitHub Issue | [Issue](references/usage/issue.md), [요구사항 문장](references/requirements.md), [예시 블록](references/example-blocks.md) |
 | Pull Request | [PR](references/usage/pr.md), [예시 블록](references/example-blocks.md) |
 | Issue와 PR의 코멘트, 코드 리뷰 | [코멘트](references/usage/comment.md) |
-| Slack, Discord 같은 팀 메신저 | [메신저](references/usage/messenger.md) |
-| 에이전트가 사용자에게 보내는 대화 답변 | 추가 파일 없음 |
+| Slack, Discord 같은 팀 메신저 | [메신저](references/usage/messenger.md), 통제 규칙의 K12, K15, K16 |
+| 에이전트가 사용자에게 보내는 대화 답변 | 통제 규칙의 K12, K15, K16 |
+| `cv-writing`을 적용하는 글 | 통제 규칙의 K15, K16. 어미와 의문문은 그 스킬을 따름 |
 
 ## 주체와 대상이 분명한 문장
 
@@ -83,7 +85,7 @@ Billit 저장소에서 작업하면 [Billit 문서 저장소](https://github.com
 - 주체와 대상, 수식어의 관계가 분명한가?
 - 추상적인 명사 나열을 실제 행동과 결과로 설명했는가?
 - 원인과 결과의 관계가 분명하며, 근거 없는 영향을 덧붙이지 않았는가?
-- [한국어 통제 규칙](references/controlled-korean.md#검사-항목)의 검사 항목을 통과했는가?
+- [한국어 통제 규칙](references/controlled-korean.md#검사-항목) 중 사용처에 적용하는 항목을 통과했는가?
 - 고치는 과정에서 조건, 의무 수준과 확정 여부가 달라지지 않았는가?
 
 ## 참고
