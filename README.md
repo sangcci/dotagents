@@ -38,5 +38,4 @@ stow -t ~ claude   # Claude Code
 - [문서 작성](docs/documentation.md)
 - [API 스펙 작성](docs/api-spec-writing.md)
 - [용어집 작성](docs/glossary-writing.md)
-- [에이전트와 개발하는 방식](docs/agent-workflow.md)
 - [스킬 목록](docs/skills.md): 스킬별 역할, 호출 방식, 출처
