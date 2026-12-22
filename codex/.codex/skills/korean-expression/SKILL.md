@@ -13,7 +13,7 @@ description: 의미가 분명하고 자연스러운 한국어로 답변과 결�
 
 저장소의 지침이나 템플릿이 구조를 정하면 그 구조를 따른다. 이때도 문장, 어미와 어휘는 이 가이드를 따른다.
 
-Billit 저장소에서 작업하면 [Billit 문서 저장소](https://github.com/JECT-Study/Billit-5th-Docs/tree/main/guide)의 `guide/` 문서가 이 가이드보다 우선한다. 두 내용이 다르면 `guide/` 문서를 따르고 이 스킬을 그 문서에 맞춰 고친다.
+Billit 저장소에서 작업하면 [Billit 문서 저장소](https://github.com/JECT-Study/Billit-5th-Docs/tree/main/guide)의 `guide/` 문서가 이 가이드보다 우선한다. 두 내용이 다르면 `guide/` 문서를 따르고, 이 스킬은 고치지 않고 차이를 사용자에게 알린다.
 
 ## 작업 순서
 
